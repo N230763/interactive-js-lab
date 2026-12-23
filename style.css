@@ -1,0 +1,233 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+body{
+    font-family:arial,sans-serif;
+    background-color:gold;
+    color:black;
+    line-height:1.6;
+}
+section{
+    scroll-margin-top:90px;
+}
+h2{
+    color:darkgreen;
+    margin-bottom:15px;
+    text-align:center;
+}
+header{
+    background-color:darkgreen;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 5%;
+    gap:20px;
+}
+.logo{
+    color:blueviolet;
+    text-decoration:none;
+    font-size:14px;
+    transition:0.3s;
+}
+.nav-links{
+    display: flex;
+    list-style:none;
+    gap:19px;
+    flex-wrap:wrap;
+}
+.nav-links a{
+    color:brown;
+    text-decoration:none;
+    font-size:14px;
+    transition:0.3s;
+}
+.nav-links a:hover{
+    color:aqua;
+}
+.cart-counter{
+    color:blueviolet;
+    font-weight:bold;
+    white-space:nowrap;
+}
+.hero{
+    min-height:420px;
+    background:linear-gradient(120deg,#174d3b,#287B58);
+    color:beige;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:60px 8%;
+    gap:30px;
+}
+.hero-content{
+    max-width:600px;
+}
+.hero.content  h1{
+    font-size:42px;
+    margin-bottom:15px;
+        
+}
+.hero-content h2{
+    color:#ffd39b;
+    text-align:left;
+    margin-bottom:15px;
+}
+.hero-content p{
+    font-size:17px;
+    margin-bottom:25px;
+}
+.hero-image{
+    font-size:65px;
+    text-align:center;
+    animation:float 3s ease-in-out infinite;
+}
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-12px);
+    }
+}
+.btn,
+.main-btn {
+   background-color:chartreuse;
+   color:blueviolet;
+   border:none;
+   padding:11px 20px;
+   border-radius:7px;
+   cursor:pointer;
+   font-size:14px;
+   font-weight:bold;
+   transition:0.3s;
+   text-decoration:none;
+   display:inline-block;
+}
+.btn:hover,
+.main-btn:hover {
+    background-color:#d96e0c;
+    transform:translateY(-3px);
+    box-shadow:0 5px 12px rgba(0,0,0,0.15);
+}
+.section{
+    padding:65px 7%;
+    text-align:center;
+}
+.section >p{
+     margin-bottom:25px; 
+}
+.info-cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:22px;
+    margin:30px 0;
+}
+.info-card{
+    background-color:beige;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+.info-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.13);
+}
+.info-card h3{
+      color:beige;
+      margin-bottom:12px;
+}
+.info-card p{
+    margin-bottom:15px;
+}
+.output{
+    background-color:#edf5ef;
+    color:aliceblue;
+    padding:15px;
+    margin:20px auto;
+    border-radius:8px;
+    border-left:4px solid white;
+    text-align:left;
+    white-space:pre-wrap;
+    min-height:20px;
+    overflow-wrap:anywhere;
+}
+.demo-box h3{
+    color:white;
+    margin-bottom:15px;
+}
+input{
+    padding:12px;
+    border:1px solid #cccccc;
+    border-radius:6px;
+    font-size:15px;
+    outline:none;
+    margin:8px;
+    max-width:100%;
+}
+.input:focus,
+.focused{
+     border-color:white;
+     box-shadow:0 0 5px rgba(242,140,40,0.3);
+}
+.search-box{
+    width:80%;
+    max-width:450px;
+    margin:20px auto;
+}
+.filter-buttons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+    margin:25px 0;
+}
+.filter-btn.active{
+    background-color:white;
+}
+.food-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:25px;
+    margin-top:30px;
+}
+.food-cart{
+    background-color:white;
+    border-radius:12px;
+    padding:22px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+.food-card:hover{
+    transform:translateY(-7px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.13);
+      
+}
+.food-image{
+    background-color:#fff0dc;
+    height:130px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:65px;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+.food-card h3{
+    color:white;
+    margin-bottom:8px;
+}
+.food-card p{
+    font-size:19px;
+    color:white;
+    font-weight:bold;
+    margin-bottom:15px;
+}

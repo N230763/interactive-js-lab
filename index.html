@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta chaeset="utf-8">
+        <meta name="viewport" content="width=device-width,intial-scale=1.0">
+        <title>campus canteen|food ordering system</title> 
+        <link rel="stylesheet" href="style.css">
+        <srcipt src="script.js" defer></srcipt>     
+
+    </head>
+    <body>
+        <header>
+            <nav class="navbar">
+                <h2 class="logo"> campus canteen</h2>
+                <ul class="nav-links">
+                    <li><a href="#home">home</a></li>
+                    <li><a href="#variables">variables&scope</a></li>
+                    <li><a href="#functions">functions</a></li>
+                    <li><a href="#events">events</a></li>
+                    <li><a href="#triggers">event triggers</a></li>
+                    <li><a href="#popups">popup boxes</a></li>
+                    <li><a href="#menu">food menu</a></li>
+                    
+                </ul>
+                <div class="cart-counter">
+                    🛒cart(<span id="headercartcount">0</span>
+                </div>
+                </nav>
+        </header>
+        <--home section-->
+            <section id="home" class="hero">
+                <div class="hero-content">
+                <h1>Welcome to campus canteen</h1>
+                <h2>fresh food,happy students!</h2>
+                <p>Enjoy delicious food at affordatble prices.
+                      order your favourite food from oue campus canteen.
+                </p>
+                <a href="#menu" class="main-btn">explore menu</a>
+                </div>
+                <div calsss="hero-image">
+                    <span>🍔🍕🍟🥪🍳</span>
+                </div>
+
+            </section>
+            <section id="variables" class="section">
+                <h2>javascript variables & scope</h2>
+                <p> javascript variables are used to store date.
+                    we use var,let and const to declare variables.
+                </p>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <h3>var</h3>
+                        <p> function scoped variable</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>let</h3>
+                        <p>block scoped constant.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>const</h3>
+                        <p>block scoped constant.</p>
+                    </div>    
+                         
+                </div>
+                <button id="scopebtn" class="btn">
+                    explore variable scope
+                </button>
+                <pre id="scopeoutput" class="output"></pre>
+            </section>
+
+
+    </body>
+</html>
