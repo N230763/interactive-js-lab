@@ -68,7 +68,8 @@ header{
 .hero{
     min-height:420px;
     background:lightpink;
-    color:black;
+    color:white;
+    font-size: larger;
     display:flex;
     justify-content:space-around;
     align-items:center;
@@ -475,4 +476,95 @@ footer p {
     height:150px;
     object-fit:cover;
     border-radius:10px;
+}
+
+[data-aos]{
+    overflow:hidden;
+}
+
+/*#particles-js{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    z-index:-1;
+    pointer-events:none;
+}
+
+#typing-text{
+    color:black;
+    font-size:24px;
+    min-height:35px;
+    display:inline-block;
+}
+typing-text + .typed-cursor{
+    font-weight:bold;
+}*/
+
+.food-container {
+    transition: transform 0.3s ease;
+    transform-style: preserve-3d;
+    cursor: pointer;
+}
+
+.food-container img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/*#typing-text {
+    color: #ff9800;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.typed-cursor {
+    color: #ff9800;
+    font-size: 25px;
+}*/
+.toastify {
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+/* Header particle background */
+.head {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+#header-particles {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Keep header content above particles */
+.head nav,
+.head .header-content {
+    position: relative;
+    z-index: 1;
+}
+
+/* Menu section particle background */
+#menu {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+#menu-particles {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
 }
