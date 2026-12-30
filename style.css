@@ -6,12 +6,20 @@
 }
 body{
     font-family:arial,sans-serif;
-    background-color:violet;
+    background-color:lightblue;
     color:black;
     line-height:1.6;
 }
 section{
     scroll-margin-top:90px;
+    border:2px solid darkblue;
+    border-radius:16px;
+    box-sizing:border-box;
+    padding:18px;
+    margin-bottom:14px;
+    margin-left:14px;
+    margin-right:14px;
+    background-color:lightpink;
 }
 h2{
     color:darkgreen;
@@ -59,13 +67,15 @@ header{
 }
 .hero{
     min-height:420px;
-    background:linear-gradient(120deg,#174d3b,#287B58);
-    color:beige;
+    background:lightpink;
+    color:black;
     display:flex;
     justify-content:space-around;
     align-items:center;
     padding:60px 8%;
     gap:30px;
+    background-image:url(images/masaladosa.jpeg);
+    background-size: cover;
 }
 .hero-content{
     max-width:600px;
@@ -99,8 +109,8 @@ header{
 }
 .btn,
 .main-btn {
-   background-color:chartreuse;
-   color:blueviolet;
+   background-color:blue;
+   color:black;
    border:none;
    padding:11px 20px;
    border-radius:7px;
@@ -113,7 +123,7 @@ header{
 }
 .btn:hover,
 .main-btn:hover {
-    background-color:violet;
+    background-color:white;
     transform:translateY(-3px);
     box-shadow:0 5px 12px rgba(0,0,0,0.15);
 }
@@ -191,7 +201,7 @@ input{
     margin:25px 0;
 }
 .filter-btn.active{
-    background-color:black;
+    background-color:white;
 }
 .food-container{
     display:grid;
@@ -203,12 +213,12 @@ input{
     background-color:white;
     border-radius:12px;
     padding:22px;
-    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    box-shadow:0 4px 12px white;
     transition:0.3s;
 }
 .food-card:hover{
     transform:translateY(-7px);
-    box-shadow:0 8px 20px rgba(0,0,0,0.13);
+    box-shadow:0 8px 20px white;
       
 }
 .food-image{
@@ -269,7 +279,7 @@ input{
 
 .qty-controls button {
     background-color: aqua;
-    color: black;
+    color: white;
     border: none;
     padding: 5px 11px;
     border-radius: 5px;
@@ -332,8 +342,8 @@ input{
 /* FOOTER */
 
 footer {
-    background-color: aquamarine;
-    color: white;
+    background-color: lightpink;
+    color: black;
     text-align: center;
     padding: 30px 15px;
     margin-top: 30px;
